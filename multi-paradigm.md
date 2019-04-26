@@ -9,3 +9,5 @@
   * [[dataflow]]
   * [[logic]]
 * [[functional]]
+
+[Comparison of multi-paradigm programming languages](https://en.wikipedia.org/wiki/Comparison_of_multi-paradigm_programming_languages)
