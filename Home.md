@@ -1,26 +1,26 @@
 # [[metaL]]
 ### very simple FORTH-like programming language
 
-- specially designed for on-device live programming
+- specially designed for [[on-device live programming]]
 - object-oriented with loosen typing
-- based on Marvin Minsky's frame model extended with ordered data containers
-- homoiconic language, metaprogramming enabled
-- uses EDS method: Executable Data Structures
+- based on Marvin Minsky's [[frame model]] extended with ordered data containers
+- [[homoiconic]] language, [[metaprogramming]] enabled
+- uses EDS method: [[Executable Data Structures]]
 
 _______________ TODO ______________
 
-### PPS : Personal Planning System
+### PPS : [[Personal Planning System]]
 
 - task scheduling, time management, and personal finance accounting
 - dynamic planning with the use of the current user context:
 geopositioning, time of day, data from sensors (camera, accelerometer,..)
 - script-driven and fully programmable by a user
 
-### KB : Knowledge Database engine
+### KB : [[Knowledge Database]] engine
 
 - uses Marvin Minsky frame model for AI-related processing
-- PIM: personal information manager
-- logic programming
+- [[PIM]]: personal information manager
+- [[logic programming]]
 - expert systems and EDS-powered object databases design
 
 (c) Dmitry Ponyatov <<dponyatov@gmail.com>> CC BY-NC-ND
