@@ -1,1 +1,3 @@
 Your mobile phone is a computer which always with you. You can take it and play with [[on-device live programming]] every time waiting for something, in transport, at a boring meeting, or having any free minute. 
+
+The [[metaL]] implementation for [[Android]] was specially designed for such a case to make your life a bit easier, as you can use it for task tracking and time management (it was the first idea of this application).
