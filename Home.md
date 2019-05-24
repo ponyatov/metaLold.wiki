@@ -6,6 +6,12 @@
 - based on Marvin Minsky's [[frame model]] extended with ordered data containers
 - [[homoiconic]] language, [[metaprogramming]] enabled
 - uses EDS method: [[Executable Data Structures]]
+- interpreter core 
+  - can be easily implemented in any (host) programming language
+    * [[Python]]
+    * [[Java]] runtime library
+  - and embedded into any software system
+    * [[Android]] application
 
 _______________ TODO ______________
 
@@ -22,6 +28,9 @@ geopositioning, time of day, data from sensors (camera, accelerometer,..)
 - [[PIM]]: personal information manager
 - [[logic programming]]
 - expert systems and EDS-powered object databases design
+
+
+***
 
 (c) Dmitry Ponyatov <<dponyatov@gmail.com>> CC BY-NC-ND
 
