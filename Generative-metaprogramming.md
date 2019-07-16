@@ -17,6 +17,7 @@ But you have the freedom to move between high-level system specification and low
 * [[Java]]
 * [[JavaScript]]
 * [[embedded C]]/[[C++]]
+* [[LLVM]] cross-compiler
 * [[ungodly C#]]
 * [[Delphi legacy]]
 
