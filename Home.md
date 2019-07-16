@@ -3,7 +3,7 @@
 * [[Knowledge Database]]
 * [[On-device mobile development platform]]
   * [[Personal Planning System]]
-* [[IoT development platform]]
+* [[metaprogramming for embedded and IoT]]
 
 ### very simple FORTH-like programming language
 
