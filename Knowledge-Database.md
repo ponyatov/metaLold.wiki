@@ -1,4 +1,4 @@
-# Documenting subsystem
+# Knowledge Database
 
 If you still can't stop documenting, build tools to make it nonlinear. Books and even small papers brokes your brain with need if arrange your ideas and text parts sequentially. Human thinking is not sequential. You think in small schemes, and sometimes in short texts. When you need to describe something, you want to shadow elements and concepts not now in view. 
 
