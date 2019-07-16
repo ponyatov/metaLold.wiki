@@ -2,6 +2,7 @@
 ## what it should become: 
 * [[Knowledge Database]]
 * [[On-device mobile development platform]]
+* [[Personal Planning System]]
 
 ### very simple FORTH-like programming language
 
