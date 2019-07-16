@@ -1,5 +1,8 @@
 # [[metaL]]
-## what it should become: [[Knowledge Database]]
+## what it should become: 
+* [[Knowledge Database]]
+* [[On-device mobile development platform]]
+
 ### very simple FORTH-like programming language
 
 - specially designed for [[on-device live programming]]
