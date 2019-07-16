@@ -1,5 +1,7 @@
 # [[metaL]]
-## what it should become: 
+## homoiconic metaprogramming system
+### what it should become: 
+* [[homoiconic metaprogramming system]]
 * [[Knowledge Database]]
 * [[On-device mobile development platform]]
   * [[Personal Planning System]]
