@@ -6,4 +6,4 @@ When you want to implement some data crunching procedure, you don’t program it
 
 This method is powerful but requires some compiler design knowledge from you, and a lot of low-level coding. So it is better to use source code generation in resource-effective languages which have production compilers like C++ and Java. Generative metaprogramming is better as you stay compatible with your teammates, and employers -- you produce code in mainstream approved languages, not forcing others to pray on your black magic of EDS.
 
-[[[The difference between frames and EDS]]
+[[The difference between frames and EDS]]
