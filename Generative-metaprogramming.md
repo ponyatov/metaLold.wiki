@@ -14,7 +14,8 @@ But you have the freedom to move between high-level system specification and low
 
 * [[Python]]
 * [[metaL]]
-* [[Java]]
+* [[Java]] / [[Android]]
+* [[Go]]
 * [[JavaScript]]
 * [[embedded C]]/[[C++]]
 * [[LLVM]] cross-compiler
