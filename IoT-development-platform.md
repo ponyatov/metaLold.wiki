@@ -1,3 +1,0 @@
-# IoT development platform
-
-* [[embedded]]
