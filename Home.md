@@ -1,4 +1,5 @@
 # [[metaL]]
+## what it should become: [[Knowledge Database]]
 ### very simple FORTH-like programming language
 
 - specially designed for [[on-device live programming]]
