@@ -2,7 +2,7 @@
 
 github:	 https://github.com/ponyatov/zen/
 
-The [[zen]] branch is a vastly limited version of `metaL` totally cleaned up from doxygen comments, tests, extra libraries, manuals, etc.
+The [[zen]] branch is a vastly limited version of `metaL` totally cleaned up from doxygen comments, tests, extra libraries, manuals, etc. It should be used only for extending core language features, but not features provided by extra libraries.
 
 The goal of this version is writing of `metaL` interpreter fully in itself language, to be used as a language core bootstrap.
 
