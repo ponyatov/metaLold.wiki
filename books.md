@@ -1,9 +1,17 @@
 # books
 
-## SICP _Structure and Interpretation of Computer Programs_
+## Scheme/Lisp
 
-* https://xuanji.appspot.com/isicp/
+* SICP _Structure and Interpretation of Computer Programs_
 
-## PLAI _Programming Languages: Application and Interpretation_
+  * https://xuanji.appspot.com/isicp/
 
-* https://www.plai.org/
+* PLAI _Programming Languages: Application and Interpretation_
+
+  * https://www.plai.org/
+
+## FORTH
+
+* https://www.forth.com/starting-forth/
+* http://thinking-forth.sourceforge.net
+
