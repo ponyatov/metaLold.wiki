@@ -6,6 +6,7 @@
 * [[On-device mobile development platform]]
   * [[Personal Planning System]]
 * [[metaprogramming for embedded and IoT]]
+* [[zen]] is core-only metacircular reference implementation
 
 ### very simple FORTH-like programming language
 
