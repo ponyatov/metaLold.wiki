@@ -1,0 +1,3 @@
+# Specifics of using EDS in embedded and IoT
+
+In [[embedded]] and [[IoT]] development there are some specifics and limitations impacts on toolchain selection and methods of programming. We'll speak later about the most limited hardware platforms which use low-end [[microcontrollers]], which mostly requires [[embedded C]] use and special methods of high-level programming. I mostly mean code-generation metaprogramming system runs on much larger host platforms (both desktop and cloud services).
