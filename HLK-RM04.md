@@ -1,4 +1,4 @@
-# HLK-RM04
+# Hi-Link HLK-RM04
 
 * MIPS32 [[Ralink RT5350F]] SoC
 * WiFi
