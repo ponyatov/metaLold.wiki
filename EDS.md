@@ -1,5 +1,8 @@
 # EDS : Executable Data Structures
 
+* [[Specifics of using EDS in embedded and IoT]]
+  - [[Golang implementation]]
+
 Are you sitting at the computer? What are you doing now? I'm myself do it many many hours every day. I do it on work and in free time as my hobby is programming. I can use a bit of a few well-known programming languages like C and Python, but they don't make me happy in programming. Too many words of code, too complex concepts, and almost all of them have no one powerful feature: you can't manipulate your program code within a program itself.
 
 It's a big disadvantage as most programming languages were designed for production use, but not for experimenting and prototyping. Most developers of programming languages ​​chase the maximum speed of code execution, the complexity of type-control systems to find most errors caused by crazy duck, portability which still was not achieved, and trying to cover all targets by designing a huge amount of libraries.
