@@ -1,7 +1,8 @@
 # HLK-RM04
 
-* MISP32 [[Ralink RT5350F]]
+* MIPS32 [[Ralink RT5350F]] SoC
 * WiFi
+* USB host
 * low-profile mesonine module
 
 * low price
