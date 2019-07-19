@@ -7,3 +7,5 @@
   - [[MSP-EXP430G2]]
     - [[MSP430G2553]]
     - [[MSP430G2452]]
+* [[ESP32]]
+  - ESP8266 obsoleted
