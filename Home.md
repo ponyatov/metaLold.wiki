@@ -1,5 +1,10 @@
 # [[metaL]]
 ## homoiconic metaprogramming system
+
+(c) Dmitry Ponyatov <<dponyatov@gmail.com>> CC BY-NC-ND
+
+[[Install]]
+
 ### what it should become: 
 * [[homoiconic metaprogramming system]]
 * [[Knowledge Database]]
